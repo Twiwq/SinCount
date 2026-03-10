@@ -44,6 +44,6 @@ We provide pretrained weights in the table below:
 | Source | Performance                                   | Weights                                                                                                                                          |
 | ------ | --------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
 | A      | B: 11.8MAE, 20.0MSE<br>Q: 109.0MAE, 180.0MSE  | [Google Drive](https://drive.google.com/file/d/1crJDMJDP6PDbDYfDZeRTZ8Sa98czurNM/view?usp=sharing) |
-| B      | A: 104.9MAE, 186.1MSE<br>Q: 169.2.1MAE, 298.1MSE | [Google Drive](https://drive.google.com/file/d/1LMjjG8EV2r7w0bCA-u2gV4TKi4XTYqsY/view?usp=sharing) |
+| B      | A: 104.9MAE, 186.1MSE<br>Q: 169.2MAE, 298.1MSE | [Google Drive](https://drive.google.com/file/d/1LMjjG8EV2r7w0bCA-u2gV4TKi4XTYqsY/view?usp=sharing) |
 
 
