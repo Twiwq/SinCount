@@ -33,9 +33,9 @@ def upsample(x, scale_factor=2, mode='bilinear'):
         return F.interpolate(x, scale_factor=scale_factor, mode=mode, align_corners=False)
 
 
-class SpatialAttention(nn.Module):
+class Low_Attention(nn.Module):
     def __init__(self, kernel_size=3):
-        super(SpatialAttention, self).__init__()
+        super(Low_Attention, self).__init__()
         self.global_avg_pool = nn.AdaptiveAvgPool2d(1)  # B C 1 1
         self.conv0 = nn.Conv2d(2, 1, kernel_size=1,  padding=0, bias=False)
         self.sigmoid = nn.Sigmoid()
@@ -102,7 +102,7 @@ class DGModel_base(nn.Module):
             ConvBlock(512 + 256 + 128, 256, kernel_size=1, padding=0, bn=True),
         )
 
-        self.spa_attention = SpatialAttention(3)
+        self.l_attention = Low_Attention(3)
 
         self.h_attention = High_Attention(256)
 
